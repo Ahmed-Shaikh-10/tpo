@@ -26,7 +26,7 @@ echo "Welcome Sir ".$data=$row['c_name' OR 'c_cont' OR 'c_mail'];
 <?php
 echo " "."<big><u>".$data=$row['c_name' OR 'c_cont' OR 'c_mail']."</u></big>"."<br>";
 ?>
-<button><a href="asearch.php">Search</a></button>
+<button><a href="csearch.php">Search</a></button>
 <button><a href="clogout.php">logout</a></button>
 </center>
 </body>

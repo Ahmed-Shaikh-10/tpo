@@ -45,6 +45,8 @@ value="" placeholder="enter degree per" ></br></br>
 <input type="text" name="job" id="name"
 value="" placeholder="enter Already have a job or not" ></br></br>
 
+<input type="text" name="s" id="name"
+value="not selected"></br></br>
   <button type="submit">SUBMIT</button>
   <input type="reset" name="reset" value="refresh"></br>
   </form></center>

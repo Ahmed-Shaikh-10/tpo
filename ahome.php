@@ -26,8 +26,12 @@ echo "Welcome ".$data=$row['a_name' OR 'a_cont' OR 'a_mail'];
 <?php
 echo " "."<big><u>".$data=$row['a_name' OR 'a_cont' OR 'a_mail']."</u></big>"." You Can Search Here..!!<br>";
 ?>
-<button><a href="asearch.php">Search</a></button>
-<button><a href="cform.php">Add Company</a></button><br>
+Search Resume
+<button><a href="asearch.php">Search</a></button><br><br>
+Add Company
+<button><a href="cform.php">Add Company</a></button><br><br>
+See Listed Student
+<button><a href="list.php">List</a></button><br><br><br>
 <button><a href="alogout.php">logout</a></button>
 </center>
 </body>
